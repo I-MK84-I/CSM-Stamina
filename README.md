@@ -2,7 +2,7 @@
 
 A realistic stamina overhaul for **Arma Reforger**. CSM - Stamina replaces how the vanilla stamina bar is calculated with a body model based on exercise science. Load, speed, slope, stance and fitness all matter, fatigue builds over a long operation, soldiers need to drink, and their heart rate shows up on the medic's monitor through ACE.
 
-> Better Stamina gives you a bigger, faster-refilling stamina bar. CSM - Stamina makes your soldier behave like a real body: heavy kit, hills and pace matter, you get tired over a long op, you need to drink, and your heart rate shows up on the medic's monitor.
+> CSM - Stamina makes your soldier behave like a real body: heavy kit, hills and pace matter, you get tired over a long op, you need to drink, and your heart rate shows up on the medic's monitor.
 
 ---
 
